@@ -1,0 +1,14 @@
+{
+  "title": "나의 작은 칸반",
+  "conditions": [
+    { "id": "C1", "kind": "test", "description": "유효한 제목을 할 일에 추가한다", "testName": "제목을 입력하면 할 일 항목이 추가된다" },
+    { "id": "C2", "kind": "test", "description": "공백 제목은 거절한다", "testName": "공백 제목은 추가되지 않는다" },
+    { "id": "C3", "kind": "test", "description": "상태를 순서대로 순환한다", "testName": "항목 상태가 할 일 진행 중 완료 순서로 순환한다" },
+    { "id": "C4", "kind": "test", "description": "지정한 항목만 삭제한다", "testName": "삭제한 ID의 항목만 목록에서 제거된다" },
+    { "id": "C5", "kind": "test", "description": "저장한 항목을 다시 불러온다", "testName": "저장한 항목의 제목과 상태가 복원된다" },
+    { "id": "C6", "kind": "test", "description": "손상된 저장 데이터를 처리한다", "testName": "손상된 저장 데이터가 오류 상태로 반환된다" },
+    { "id": "C7", "kind": "test", "description": "저장 장치가 거절한 쓰기를 처리한다", "testName": "저장 실패가 성공으로 표시되지 않는다" },
+    { "id": "C8", "kind": "rubric", "description": "화면의 세 조작이 공개 함수를 호출하고 저장 실패를 사용자에게 알린다" },
+    { "id": "C9", "kind": "rubric", "description": "미룬 기능이나 외부 패키지·서버·외부 연결이 없다" }
+  ]
+}

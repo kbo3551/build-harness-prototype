@@ -1,0 +1,10 @@
+{
+  "name": "build-harness-product",
+  "version": "0.0.0",
+  "private": true,
+  "description": "만들기 하네스가 채우는 한 화면 웹 도구. 외부 패키지 없음.",
+  "scripts": {
+    "test": "node --test"
+  },
+  "engines": { "node": ">=20" }
+}

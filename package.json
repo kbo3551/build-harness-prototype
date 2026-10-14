@@ -1,0 +1,14 @@
+{
+  "name": "chatgpt-codex-build-harness",
+  "version": "1.0.0",
+  "private": true,
+  "description": "ChatGPT로 요구를 정리하고 Codex로 만들고 검증하는 한 화면 웹 도구 하네스",
+  "scripts": {
+    "init": "node scripts/harness.cjs init",
+    "check": "node scripts/harness.cjs test",
+    "gate": "node scripts/harness.cjs gate",
+    "dashboard": "node scripts/harness.cjs render",
+    "test": "node --test test/harness.test.cjs"
+  },
+  "engines": { "node": ">=20" }
+}
